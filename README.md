@@ -1,5 +1,14 @@
 <div align="center">
 
+<a href="https://ibb.co/BVwcD0mt">
+  <img src="https://i.ibb.co/gM6m1kG3/Chat-GPT-Image-Jul-12-2026-09-06-32-AM.png"
+       alt="Vishal Shaw GitHub Banner"
+       width="100%">
+</a>
+
+</div>
+<div align="center">
+
 <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:6C63FF,50:8B5CF6,100:4F46E5&text=Vishal%20Shaw&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=850&lines=Student+%7C+Graphic+Designer;Front-End+Developer;Creative+Problem+Solver;Learning+AI+%26+Modern+Web+Development;Always+Building+Something+Awesome"/>
